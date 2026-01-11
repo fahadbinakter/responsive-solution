@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 10px;
+               
+        }
+        .Tiger{
+            border: 1px dashed purple;
+            border-radius: 10px;
+            padding: 10px;
+        }
+        .Tiger img{
+            width: 100%;
+        }
+
+        /*small device*/
+
+        @media screen  and (max-width: 576px){
+            .container{
+                grid-template-columns: repeat(1,1fr);
+            }
+            .Tiger{
+                background-color: rgb(64, 201, 255);
+                color: azure;
+            }
+            .Tiger img{
+                max-width: 100%;
+            }
+        } 
+        
+        
+        /*medium device*/
+
+        @media screen and(min-width:576px) and(max-width:992px){
+            .container{
+                grid-template-columns: repeat(2,1fr);
+            }
+        }
+            
+        
+
+        
+    </style>
+</head>
+<body>
+    <h1>Responsiveness with Meadia Query</h1>
+    <hr>
+
+    <div class="container">
+        <div class="Tiger">
+            <img src="https://earth.org/wp-content/uploads/2025/07/1024-x-683-px-76-1200x800.jpg"alt="">
+            <h3>tiger.item-1</h3>
+            <p>price$100</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ut iusto pariatur in est blanditiis ea explicabo corrupti dignissimos accusamus dolorem.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="Tiger">
+            <img src="https://earth.org/wp-content/uploads/2025/07/1024-x-683-px-76-1200x800.jpg"alt="">
+            <h3>tiger.item-2</h3>
+            <p>price$200</p>
+            <p>At nisi fugit praesentium ipsum, optio modi natus voluptatum blanditiis excepturi debitis laborum, magni ab provident reprehenderit voluptates, incidunt labore.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="Tiger">
+            <img src="https://earth.org/wp-content/uploads/2025/07/1024-x-683-px-76-1200x800.jpg"alt="">
+            <h3>tiger.item-3</h3>
+            <p>price$300</p>
+            <p>Distinctio obcaecati, eum ducimus doloremque iusto aperiam, fuga ipsa accusamus neque itaque accusantium deleniti sunt? Consequatur libero ipsa quia aliquid.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="Tiger">
+            <img src="https://earth.org/wp-content/uploads/2025/07/1024-x-683-px-76-1200x800.jpg"alt="">
+            <h3>tiger.item-4</h3>
+            <p>price$400</p>
+            <p>Quasi, corrupti error quas repellat asperiores autem dignissimos? Dicta excepturi quod aliquam consequuntur nisi aperiam aliquid eum. Sunt, totam voluptatibus.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="Tiger">
+            <img src="https://earth.org/wp-content/uploads/2025/07/1024-x-683-px-76-1200x800.jpg"alt="">
+            <h3>tiger.item-5</h3>
+            <p>price$500</p>
+            <p>Inventore dolore, deserunt, tempore asperiores autem cupiditate totam beatae amet at molestiae doloribus itaque voluptatum dolorum voluptate, et maxime dolorem.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="Tiger">
+            <img src="https://earth.org/wp-content/uploads/2025/07/1024-x-683-px-76-1200x800.jpg"alt="">
+            <h3>tiger.item-6</h3>
+            <p>price$600</p>
+            <p>Architecto, consectetur? Vero, doloremque sunt. Ipsam ullam eligendi autem hic deleniti corrupti itaque nam neque rem, ab a? Enim, consectetur?</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="Tiger">
+            <img src="https://earth.org/wp-content/uploads/2025/07/1024-x-683-px-76-1200x800.jpg"alt="">
+            <h3>tiger.item-7</h3>
+            <p>price$700</p>
+            <p>Iste possimus consectetur corporis praesentium ducimus accusamus vero laborum nisi, in voluptatem nemo, provident nesciunt nostrum. Pariatur voluptatem ipsa laboriosam!</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="Tiger">
+            <img src="https://earth.org/wp-content/uploads/2025/07/1024-x-683-px-76-1200x800.jpg"alt="">
+            <h3>tiger.item-8</h3>
+            <p>price$800</p>
+            <p>Autem necessitatibus rem aliquam fuga repellat aliquid voluptatibus dicta error, corrupti eaque alias eos consequuntur ullam totam sit velit provident!</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="Tiger">
+            <img src="https://earth.org/wp-content/uploads/2025/07/1024-x-683-px-76-1200x800.jpg"alt="">
+            <h3>tiger.item-9</h3>
+            <p>price$900</p>
+            <p>Officiis reprehenderit quos expedita, nemo error eligendi dolore voluptate molestiae iusto excepturi ea. Tenetur fugiat veritatis, dicta veniam cum qui.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="Tiger">
+            <img src="https://earth.org/wp-content/uploads/2025/07/1024-x-683-px-76-1200x800.jpg"alt="">
+            <h3>tiger.item-10</h3>
+            <p>price$1000</p>
+            <p>Est illum tempore dolores excepturi iure deleniti incidunt nemo? Neque ex rem, iste temporibus maiores in cum quisquam corporis itaque!</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="Tiger">
+            <img src="https://earth.org/wp-content/uploads/2025/07/1024-x-683-px-76-1200x800.jpg"alt="">
+            <h3>tiger.item-11</h3>
+            <p>price$1100</p>
+            <p>Officiis aliquid provident optio nulla totam praesentium at doloremque numquam temporibus autem doloribus, rem vitae modi illum consequuntur excepturi cupiditate.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="Tiger">
+            <img src="https://earth.org/wp-content/uploads/2025/07/1024-x-683-px-76-1200x800.jpg" alt="">
+            <h3>tiger.item-12</h3>
+            <p>price$1200</p>
+            <p>Quos in quaerat voluptas, corrupti voluptatum esse cum nobis omnis. Dolorem facere quam nam nostrum. Voluptate neque aliquam sunt consequatur?</p>
+            <button>Buy Now</button>
+        </div>
+    </div>
+</body>
+</html>
